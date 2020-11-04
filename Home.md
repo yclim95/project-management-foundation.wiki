@@ -1,5 +1,5 @@
 - [Project Management](#project-management)
-  * [Deliver Successful Project](#deliver-successful-project)
+  * [Deliver Successful Project](https://github.com/yclim95/project-management-foundation/wiki/Deliver-Successful-Project)
   * [What you should Know?](#what-you-should-know-)
   * [1. Get to Know Project Management](#1-get-to-know-project-management)
     + [1.1 What is a project?](#11-what-is-a-project-)
