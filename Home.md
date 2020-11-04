@@ -1,5 +1,4 @@
 - [Project Management](#project-management)
-  * [TABLE OF CONTENTs](#table-of-contents)
   * [Deliver Successful Project](#deliver-successful-project)
   * [What you should Know?](#what-you-should-know-)
   * [1. Get to Know Project Management](#1-get-to-know-project-management)
